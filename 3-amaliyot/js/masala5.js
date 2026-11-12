@@ -28,7 +28,7 @@ function guruhNatijasi(talabalar) {
 console.log(guruhNatijasi([
   { ism: "Ali", ball: 85 },
   { ism: "Vali", ball: 92 },
-  { ism: "Gulnoza", ball: 78 }
+  { ism: "Guli", ball: 78 }
 ])); // { ortacha: 85, engYaxshi: "Vali" }
 
 console.log(guruhNatijasi([
