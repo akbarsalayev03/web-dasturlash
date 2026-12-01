@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4-amaliy ish — Universitet klubi — Katalog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">Robototexnika klubi</a>
+    <nav class="main-nav" aria-label="Asosiy menyu">
+      <ul>
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="katalog.html" class="active">Katalog</a></li>
+        <li><a href="aloqa.html">Aloqa</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Klubdagi hodisalar</h1>
+      <p>Ma'lumotlar massividan yaratilgan katalog — qidiruv, filtr va saralash.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Qidiruv, filtr, saralash -->
+      <div class="filtrlar">
+        <input type="text" id="qidiruv" placeholder="Nomi bo‘yicha qidirish..." class="input-qidiruv" />
+        <select id="kategoriya">
+          <option value="barchasi">Barchasi</option>
+          <option value="IT">IT</option>
+          <option value="robototexnika">Robototexnika</option>
+          <option value="kitobxonlar">Kitobxonlar</option>
+        </select>
+        <select id="saralash">
+          <option value="">Saralash (standart)</option>
+          <option value="narx-osish">Narx bo‘yicha o‘sish</option>
+          <option value="narx-kamayish">Narx bo‘yicha kamayish</option>
+          <option value="nom-alifbo">Nom bo‘yicha alifbo</option>
+        </select>
+      </div>
+
+      <!-- Statistika bloki -->
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num" id="jami-soni">0</div>
+          <div class="stat-label">Jami elementlar</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" id="ortacha-narx">0</div>
+          <div class="stat-label">O‘rtacha narx</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" id="eng-qimmat-nomi">—</div>
+          <div class="stat-label">Eng qimmat element</div>
+        </div>
+      </div>
+
+      <!-- Xabar va natija -->
+      <div id="xabar"></div>
+      <p id="natija-soni" class="natija-soni">0</p>
+
+      <!-- Kartalar konteyneri -->
+      <div id="katalog" class="katalog"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h3>Robototexnika klubi</h3>
+      <p>IT, robototexnika va kitobxonlar sohasida bo‘lib foydalana olasiz.</p>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Robototexnika klubi</div>
+</main>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div id="modal-content" class="modal-content"></div>
+  <button class="modal-close">&times;</button>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
