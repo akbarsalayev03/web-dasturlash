@@ -15,3 +15,5 @@ console.log(kataHarflarSoni("salom"));                // 0
 console.log(kataHarflarSoni("JavaScript"));           // 2
 console.log(kataHarflarSoni(""));                     // 0
 console.log(kataHarflarSoni("ABCdefGHI"));            // 6
+
+// Har bir katta lotin harf (A-Z) sanaydi
