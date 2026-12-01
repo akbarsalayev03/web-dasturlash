@@ -7,8 +7,8 @@ function ekuk(a, b) {
     x = y;
     y = qolgan;
   }
-  let gcd = x;
-  return (a * b) / gcd;
+  let ekub = x;
+  return (a * b) / ekub;
 }
 
 console.log(ekuk(4, 6));     // 12
