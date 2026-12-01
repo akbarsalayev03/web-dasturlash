@@ -17,3 +17,5 @@ console.log(harflarChastotasi("veb"));          // { v: 1, e: 1, b: 1 }
 console.log(harflarChastotasi("Hello World"));   // { H: 1, e: 1, l: 2, o: 2, W: 1, r: 1, d: 1 }
 console.log(harflarChastotasi(""));             // {}
 console.log(harflarChastotasi("AaAAaa"));       // { A: 3, a: 3 }
+
+// Harf chastotasini (takrorlanish sonini) hisoblaydi
