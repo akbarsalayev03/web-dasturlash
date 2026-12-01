@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4-amaliy ish — Universitet klubi — Katalog</title>
+  <title>Universitet klubi — Katalog</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
 
 <header class="site-header">
   <div class="header-inner">
-    <a href="index.html" class="logo">Robototexnika klubi</a>
+    <a href="index.html" class="logo">🎓 Universitet klubi</a>
+    <button class="mobile-menu-toggle" aria-label="Menyu ochish">☰</button>
     <nav class="main-nav" aria-label="Asosiy menyu">
       <ul>
         <li><a href="index.html">Bosh sahifa</a></li>
@@ -48,25 +49,8 @@
         </select>
       </div>
 
-      <!-- Statistika bloki -->
-      <div class="stats">
-        <div class="stat">
-          <div class="stat-num" id="jami-soni">0</div>
-          <div class="stat-label">Jami elementlar</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num" id="ortacha-narx">0</div>
-          <div class="stat-label">O‘rtacha narx</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num" id="eng-qimmat-nomi">—</div>
-          <div class="stat-label">Eng qimmat element</div>
-        </div>
-      </div>
-
-      <!-- Xabar va natija -->
-      <div id="xabar"></div>
-      <p id="natija-soni" class="natija-soni">0</p>
+      <div class="xabar" id="xabar"></div>
+      <p class="natija-soni" id="natija-soni">0</p>
 
       <!-- Kartalar konteyneri -->
       <div id="katalog" class="katalog"></div>
@@ -77,16 +61,23 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-col">
-      <h3>Robototexnika klubi</h3>
+      <h3>Universitet klubi</h3>
       <p>IT, robototexnika va kitobxonlar sohasida bo‘lib foydalana olasiz.</p>
     </div>
+    <div class="footer-col">
+      <h3>Navigatsiya</h3>
+      <ul>
+        <li><a href="katalog.html">Katalog</a></li>
+        <li><a href="aloqa.html">Aloqa</a></li>
+      </ul>
+    </div>
   </div>
-  <div class="copyright">© 2026 Robototexnika klubi</div>
-</main>
+  <div class="copyright">© 2026 Universitet klubi. Barcha huquqlar himoyalangan.</div>
+</footer>
 
 <!-- Modal -->
 <div id="modal" class="modal">
-  <div id="modal-content" class="modal-content"></div>
+  <div class="modal-content" id="modal-content"></div>
   <button class="modal-close">&times;</button>
 </div>
 

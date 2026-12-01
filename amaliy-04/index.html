@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4-amaliy ish — Universitet klubi</title>
+  <title>Universitet klubi — Bosh sahifa</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
 
 <header class="site-header">
   <div class="header-inner">
-    <a href="#" class="logo">Universitet klubi</a>
+    <a href="index.html" class="logo">🎓 Universitet klubi</a>
+    <button class="mobile-menu-toggle" aria-label="Menyu ochish">☰</button>
     <nav class="main-nav" aria-label="Asosiy menyu">
       <ul>
+        <li><a href="index.html" class="active">Bosh sahifa</a></li>
         <li><a href="katalog.html">Katalog</a></li>
         <li><a href="aloqa.html">Aloqa</a></li>
       </ul>
@@ -24,29 +26,33 @@
   <section class="hero">
     <div class="hero-content">
       <h1>Universitet klubi</h1>
-      <p>IT, robototexnika va kitobxonlar sohasida bo'lib foydalana olasiz.</p>
+      <p>IT, robototexnika va kitobxonlar sohasida bilim oling, tajriba gainsangiz, yangi do'stlar toping.</p>
+      <div class="hero-actions">
+        <a href="katalog.html" class="btn btn-primary">Katalogga kirish</a>
+        <a href="aloqa.html" class="btn btn-light">Biz bilan bog'laning</a>
+      </div>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
       <!-- Statistika bloki -->
-      <div class="stats-stil">
+      <div class="stats">
         <div class="stat">
-          <div class="stat-num" id="jami-soni">0</div>
-          <div class="stat-label">Jami elementlar</div>
+          <span class="stat-num" id="jami-soni">0</span>
+          <span class="stat-label">Jami elementlar</span>
         </div>
         <div class="stat">
-          <div class="stat-num" id="ortacha-narx">0</div>
-          <div class="stat-label">O‘rtacha narx</div>
+          <span class="stat-num" id="ortacha-narx">0</span>
+          <span class="stat-label">O‘rtacha narx</span>
         </div>
         <div class="stat">
-          <div class="stat-num" id="eng-qimmat-nomi">—</div>
-          <div class="stat-label">Eng qimmat element</div>
+          <span class="stat-num" id="eng-qimmat-nomi">—</span>
+          <span class="stat-label">Eng qimmat element</span>
         </div>
       </div>
 
-      <p>Quyida klubdagi faoliyatingiz haqida namunaviy ma'lumotlar ko‘rinishida ko‘rishingiz mumkin.</p>
+      <p class="section-lead">Quyida klubdagi faoliyatingiz haqida namunaviy ma'lumotlar ko'rinishida berilgan.</p>
     </div>
   </section>
 </main>
@@ -55,7 +61,7 @@
   <div class="footer-inner">
     <div class="footer-col">
       <h3>Universitet klubi</h3>
-      <p>IT, robototexnika va kitobxonlar sohasida bo‘lib foydalana olasiz.</p>
+      <p>IT, robototexnika va kitobxonlar sohasida o'quvchilarga bepul va pulli kurslar taqdim etamiz.</p>
     </div>
     <div class="footer-col">
       <h3>Navigatsiya</h3>
@@ -65,12 +71,12 @@
       </ul>
     </div>
   </div>
-  <div class="copyright">© 2026 Universitet klubi</div>
+  <div class="copyright">© 2026 Universitet klubi. Barcha huquqlar himoyalangan.</div>
 </footer>
 
 <!-- Modal -->
 <div id="modal" class="modal">
-  <div id="modal-content" class="modal-content"></div>
+  <div class="modal-content" id="modal-content"></div>
   <button class="modal-close">&times;</button>
 </div>
 
