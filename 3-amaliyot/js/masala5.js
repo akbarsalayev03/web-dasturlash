@@ -48,3 +48,5 @@ console.log(guruhNatijasi([]));// { ortacha: 0, engYaxshi: "" }
 console.log(guruhNatijasi([
   { ism: "Solo", ball: 92 }
 ])); // { ortacha: 92, engYaxshi: "Solo" }
+
+// Talabalar balllarining o'rtachasi va eng yuqori ballni hisoblaydi
