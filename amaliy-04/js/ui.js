@@ -1,21 +1,3 @@
-// Header va footer ni includes/ dan yuklash
-async function ulashKomponentlar() {
-  const headerEl = document.getElementById("header-include");
-  const footerEl = document.getElementById("footer-include");
-
-  if (headerEl) {
-    const resp = await fetch("includes/header.html");
-    headerEl.innerHTML = await resp.text();
-  }
-
-  if (footerEl) {
-    const resp = await fetch("includes/footer.html");
-    footerEl.innerHTML = await resp.text();
-  }
-}
-
-ulashKomponentlar();
-
 const modal = document.getElementById("modal");
 const modalClose = document.querySelector(".modal-close");
 const modalContent = document.getElementById("modal-content");
