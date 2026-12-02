@@ -7,11 +7,11 @@
 **Mavzu:** Universitet klubi (IT, robototexnika, kitobxonlar)
 
 ## Talabalar
-1. **js/data.js** fayli: kamida 10 ta obyekt, har birda kamida 6 ta xususiyat (id, nom, kategoriya, narx, mavjud, rasm, teglar).
-2. **katalog.html** dagi kartalar JS orqali yaratiladi (createElement).
-3. **qidiruv** (input), **kategoriya** (select/tugma), **saralash** (narx/nom) funksiyalari.
-4. **modal** komponenti: kartadagi «Batafsil» tugmasi bilan ochiladi.
-5. **Event delegation** va **forma tekshiruvi** (preventDefault, xato xabarlar).
+1. **js/data.js** — kamida 10 ta obyekt, har birida kamida 6 ta xususiyat (id, nom, kategoriya, narx, mavjud, rasm, teglar).
+2. **katalog.html** — kartalar JS orqali yaratiladi (createElement).
+3. **Qidiruv** (input), **Filtr** (select), **Saralash** (narx/nom) funksiyalari.
+4. **Modal** komponenti — «Batafsil» tugmasi bilan ochiladi.
+5. **Event delegation** va **Forma tekshiruvi** (preventDefault, xato xabarlar).
 
 ## Foydalanish
 - `index.html` → F12 → Console
