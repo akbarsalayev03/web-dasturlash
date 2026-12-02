@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Universitet klubi — Bosh sahifa</title>
+  <title>Universitet klubi — Aloqa</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
@@ -14,44 +14,48 @@
     <button class="mobile-menu-toggle" aria-label="Menyu ochish">☰</button>
     <nav class="main-nav" aria-label="Asosiy menyu">
       <ul>
-        <li><a href="index.html" class="active">Bosh sahifa</a></li>
+        <li><a href="index.html">Bosh sahifa</a></li>
         <li><a href="katalog.html">Katalog</a></li>
-        <li><a href="aloqa.html">Aloqa</a></li>
+        <li><a href="aloqa.html" class="active">Aloqa</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Universitet klubi</h1>
-      <p>IT, robototexnika va kitobxonlar sohasida bilim oling, tajriba gainsangiz, yangi do'stlar toping.</p>
-      <div class="hero-actions">
-        <a href="katalog.html" class="btn btn-primary">Katalogga kirish</a>
-        <a href="aloqa.html" class="btn btn-light">Biz bilan bog'laning</a>
-      </div>
-    </div>
-  </section>
-
   <section class="section">
     <div class="container">
-      <div class="stats">
-        <div class="stat">
-          <span class="stat-num" id="jami-soni">0</span>
-          <span class="stat-label">Jami elementlar</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num" id="ortacha-narx">0</span>
-          <span class="stat-label">O‘rtacha narx</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num" id="eng-qimmat-nomi">—</span>
-          <span class="stat-label">Eng qimmat element</span>
-        </div>
-      </div>
+      <h1>Klubga yozilish</h1>
+      <p>Iltimos, ma'lumotlaringizni to'liq va to'g'ri kiriting.</p>
 
-      <p class="section-lead">Quyida klubdagi faoliyatingiz haqida namunaviy ma'lumotlar ko'rinishida berilgan.</p>
+      <form id="aloqa-form" class="form-card" novalidate>
+        <div class="field">
+          <label for="ism">Ism</label>
+          <input type="text" id="ism" name="ism" placeholder="Ism" />
+        </div>
+
+        <div class="field">
+          <label for="familya">Familya</label>
+          <input type="text" id="familya" name="familya" placeholder="Familya" />
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" />
+        </div>
+
+        <div class="field">
+          <label for="telefon">Telefon</label>
+          <input type="text" id="telefon" name="telefon" placeholder="+998XXXXXXXXX" />
+        </div>
+
+        <div class="field">
+          <label for="xabar">Xabar</label>
+          <textarea id="xabar" name="xabar" rows="4" placeholder="Qisqacha xabar (kamida 10 belgi)"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Yuborish</button>
+      </form>
     </div>
   </section>
 </main>
@@ -65,6 +69,7 @@
     <div class="footer-col">
       <h3>Navigatsiya</h3>
       <ul>
+        <li><a href="index.html">Bosh sahifa</a></li>
         <li><a href="katalog.html">Katalog</a></li>
         <li><a href="aloqa.html">Aloqa</a></li>
       </ul>
@@ -73,7 +78,6 @@
   <div class="copyright">© 2026 Universitet klubi. Barcha huquqlar himoyalangan.</div>
 </footer>
 
-<!-- Modal -->
 <div id="modal" class="modal">
   <div class="modal-content" id="modal-content"></div>
   <button class="modal-close">&times;</button>
