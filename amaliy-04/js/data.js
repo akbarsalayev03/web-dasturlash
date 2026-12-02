@@ -1,6 +1,3 @@
-// 4-amaliy ish — js/data.js
-// Universitet klubi (IT, robototexnika, kitobxonlar) — ma'lumotlar massivi
-
 const klubElementlari = [
   {
     id: 1,
