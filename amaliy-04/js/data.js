@@ -5,7 +5,7 @@ const klubElementlari = [
     kategoriya: "robototexnika",
     narx: 150000,
     mavjud: true,
-    rasm: "rasmlar/arduino.jpg",
+    rasm: "rasmlar/arduino.svg",
     teglar: ["mikrokontroller", "dasturlash", "yangi"]
   },
   {
@@ -14,7 +14,7 @@ const klubElementlari = [
     kategoriya: "IT",
     narx: 200000,
     mavjud: true,
-    rasm: "rasmlar/python.jpg",
+    rasm: "rasmlar/python.svg",
     teglar: ["dasturlash", "backend", "populyar"]
   },
   {
@@ -23,7 +23,7 @@ const klubElementlari = [
     kategoriya: "robototexnika",
     narx: 300000,
     mavjud: false,
-    rasm: "rasmlar/robot.jpg",
+    rasm: "rasmlar/robot.svg",
     teglar: ["amaliyot", "sensor", "motor"]
   },
   {
@@ -32,7 +32,7 @@ const klubElementlari = [
     kategoriya: "IT",
     narx: 250000,
     mavjud: true,
-    rasm: "rasmlar/web.jpg",
+    rasm: "rasmlar/web.svg",
     teglar: ["frontend", "html", "css", "javascript"]
   },
   {
@@ -41,87 +41,79 @@ const klubElementlari = [
     kategoriya: "robototexnika",
     narx: 350000,
     mavjud: true,
-    rasm: "rasmlar/3d.jpg",
+    rasm: "rasmlar/3d.svg",
     teglar: ["3d-print", "modellash", "CAD"]
   },
   {
-    id: 6,
+    id: 5,
     nomi: "Kitob klubi: Sun'iy intellekt",
     kategoriya: "kitobxonlar",
     narx: 0,
     mavjud: true,
-    rasm: "rasmlar/ai-book.jpg",
+    rasm: "rasmlar/ai-book.svg",
     teglar: ["kitob", "AI", "muhokama"]
   },
   {
-    id: 7,
+    id: 6,
     nomi: "Mobil ilovalar (React Native)",
     kategoriya: "IT",
     narx: 400000,
     mavjud: true,
-    rasm: "rasmlar/mobile.jpg",
+    rasm: "rasmlar/mobile.svg",
     teglar: ["mobil", "react-native", "cross-platform"]
   },
   {
-    id: 8,
+    id: 7,
     nomi: "IoT va smart uy tizimlari",
     kategoriya: "robototexnika",
     narx: 280000,
     mavjud: true,
-    rasm: "rasmlar/iot.jpg",
+    rasm: "rasmlar/iot.svg",
     teglar: ["IoT", "sensor", "avtomatika"]
   },
   {
-    id: 9,
+    id: 7,
     nomi: "Kitob klubi: Dasturlash psixologiyasi",
     kategoriya: "kitobxonlar",
     narx: 0,
     mavjud: true,
-    rasm: "rasmlar/psych-book.jpg",
+    rasm: "rasmlar/psych-book.svg",
     teglar: ["kitob", "psixologiya", "samorivojlanish"]
   },
   {
-    id: 10,
+    id: 8,
     nomi: "Ma'lumotlar bazasi va SQL",
     kategoriya: "IT",
     narx: 180000,
     mavjud: true,
-    rasm: "rasmlar/sql.jpg",
+    rasm: "rasmlar/sql.svg",
     teglar: ["database", "sql", "backend"]
   },
   {
-    id: 11,
+    id: 9,
     nomi: "Raspberry Pi loyihalari",
     kategoriya: "robototexnika",
     narx: 220000,
     mavjud: false,
-    rasm: "rasmlar/raspberry.jpg",
+    rasm: "rasmlar/raspberry.svg",
     teglar: ["raspberry-pi", "linux", "server"]
   },
   {
-    id: 12,
+    id: 10,
     nomi: "Kitob klubi: Clean Code",
     kategoriya: "kitobxonlar",
     narx: 0,
     mavjud: true,
-    rasm: "rasmlar/clean-code.jpg",
+    rasm: "rasmlar/clean-code.svg",
     teglar: ["kitob", "clean-code", "best-practices"]
+  },
+  {
+    id: 11,
+    nomi: "Ma'lumotlar bazasi va SQL",
+    kategoriya: "IT",
+    narx: 180000,
+    mavjud: true,
+    rasm: "rasmlar/sql.svg",
+    teglar: ["database", "sql", "backend"]
   }
 ];
-
-// Statistika hisoblash (reduce, find ishlatiladi)
-const jamiElementlar = klubElementlari.length;
-
-const ortachaNarx = klubElementlari
-  .filter(e => e.narx > 0) // faqat pulli elementlar
-  .reduce((sum, e) => sum + e.narx, 0) / klubElementlari.filter(e => e.narx > 0).length;
-
-const engQimmat = klubElementlari
-  .filter(e => e.narx > 0)
-  .reduce((max, e) => (e.narx > max.narx ? e : max), klubElementlari[0]);
-
-// Global o'zgaruvchilar (boshqa fayllar uchun)
-window.klubElementlari = klubElementlari;
-window.jamiElementlar = jamiElementlar;
-window.ortachaNarx = Math.round(ortachaNarx);
-window.engQimmat = engQimmat;
