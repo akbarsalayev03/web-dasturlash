@@ -1,4 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
-  <rect fill="#e2e8f0" width="400" height="240"/>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="system-ui" font-size="20" fill="#64748b">PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="bg-ai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg-ai)"/>
+  <circle cx="65" cy="50" r="62" fill="#c4b5fd" opacity="0.14"/>
+  <circle cx="345" cy="190" r="68" fill="#e879f9" opacity="0.12"/>
+  <g transform="translate(115, 34)">
+    <g stroke="#c4b5fd" stroke-width="2" opacity="0.85">
+      <line x1="45" y1="26" x2="85" y2="12"/><line x1="85" y1="12" x2="125" y2="26"/>
+      <line x1="45" y1="26" x2="85" y2="48"/><line x1="125" y1="26" x2="85" y2="48"/>
+      <line x1="85" y1="12" x2="85" y2="48"/>
+    </g>
+    <circle cx="45" cy="26" r="7" fill="#38bdf8"/>
+    <circle cx="85" cy="12" r="8" fill="#f0abfc"/>
+    <circle cx="125" cy="26" r="7" fill="#38bdf8"/>
+    <circle cx="85" cy="48" r="7" fill="#a78bfa"/>
+    <path d="M18 72 Q52 62 85 74 L85 128 Q52 116 18 126 Z" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2"/>
+    <path d="M152 72 Q118 62 85 74 L85 128 Q118 116 152 126 Z" fill="#ede9fe" stroke="#ddd6fe" stroke-width="2"/>
+    <line x1="32" y1="86" x2="72" y2="90" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/>
+    <line x1="32" y1="100" x2="72" y2="104" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+    <line x1="98" y1="90" x2="138" y2="86" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/>
+    <line x1="98" y1="104" x2="138" y2="100" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="200" y="205" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#f5f3ff">SUN'IY INTELLEKT</text>
 </svg>

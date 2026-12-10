@@ -1,4 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
-  <rect fill="#e2e8f0" width="400" height="240"/>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="system-ui" font-size="20" fill="#64748b">PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="bg-psych" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg-psych)"/>
+  <circle cx="340" cy="48" r="60" fill="#fde68a" opacity="0.16"/>
+  <circle cx="60" cy="195" r="64" fill="#fbbf24" opacity="0.12"/>
+  <g transform="translate(115, 28)">
+    <circle cx="85" cy="34" r="22" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/>
+    <rect x="76" y="54" width="18" height="10" rx="3" fill="#cbd5e1"/>
+    <path d="M78 36 Q85 24 92 36" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="85" y1="4" x2="85" y2="9" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="56" y1="34" x2="61" y2="34" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="109" y1="34" x2="114" y2="34" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M18 76 Q52 66 85 78 L85 132 Q52 120 18 130 Z" fill="#fffbeb" stroke="#fde68a" stroke-width="2"/>
+    <path d="M152 76 Q118 66 85 78 L85 132 Q118 120 152 130 Z" fill="#fef3c7" stroke="#fde68a" stroke-width="2"/>
+    <line x1="32" y1="92" x2="72" y2="96" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+    <line x1="32" y1="106" x2="72" y2="110" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+    <line x1="98" y1="96" x2="138" y2="92" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+    <line x1="98" y1="110" x2="138" y2="106" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="200" y="205" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5" fill="#fffbeb">DASTURLASH PSIXOLOGIYASI</text>
 </svg>

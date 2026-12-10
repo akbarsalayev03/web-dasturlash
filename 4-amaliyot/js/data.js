@@ -45,7 +45,7 @@ const klubElementlari = [
     teglar: ["3d-print", "modellash", "CAD"]
   },
   {
-    id: 5,
+    id: 6,
     nomi: "Kitob klubi: Sun'iy intellekt",
     kategoriya: "kitobxonlar",
     narx: 0,
@@ -54,7 +54,7 @@ const klubElementlari = [
     teglar: ["kitob", "AI", "muhokama"]
   },
   {
-    id: 6,
+    id: 7,
     nomi: "Mobil ilovalar (React Native)",
     kategoriya: "IT",
     narx: 400000,
@@ -63,7 +63,7 @@ const klubElementlari = [
     teglar: ["mobil", "react-native", "cross-platform"]
   },
   {
-    id: 7,
+    id: 8,
     nomi: "IoT va smart uy tizimlari",
     kategoriya: "robototexnika",
     narx: 280000,
@@ -72,7 +72,7 @@ const klubElementlari = [
     teglar: ["IoT", "sensor", "avtomatika"]
   },
   {
-    id: 7,
+    id: 9,
     nomi: "Kitob klubi: Dasturlash psixologiyasi",
     kategoriya: "kitobxonlar",
     narx: 0,
@@ -81,7 +81,7 @@ const klubElementlari = [
     teglar: ["kitob", "psixologiya", "samorivojlanish"]
   },
   {
-    id: 8,
+    id: 10,
     nomi: "Ma'lumotlar bazasi va SQL",
     kategoriya: "IT",
     narx: 180000,
@@ -90,7 +90,7 @@ const klubElementlari = [
     teglar: ["database", "sql", "backend"]
   },
   {
-    id: 9,
+    id: 11,
     nomi: "Raspberry Pi loyihalari",
     kategoriya: "robototexnika",
     narx: 220000,
@@ -99,7 +99,7 @@ const klubElementlari = [
     teglar: ["raspberry-pi", "linux", "server"]
   },
   {
-    id: 10,
+    id: 12,
     nomi: "Kitob klubi: Clean Code",
     kategoriya: "kitobxonlar",
     narx: 0,
@@ -108,7 +108,7 @@ const klubElementlari = [
     teglar: ["kitob", "clean-code", "best-practices"]
   },
   {
-    id: 11,
+    id: 13,
     nomi: "Ma'lumotlar bazasi va SQL",
     kategoriya: "IT",
     narx: 180000,

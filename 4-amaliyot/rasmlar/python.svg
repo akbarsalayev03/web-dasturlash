@@ -1,4 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
-  <rect fill="#e2e8f0" width="400" height="240"/>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="system-ui" font-size="20" fill="#64748b">PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="bg-python" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg-python)"/>
+  <circle cx="65" cy="45" r="58" fill="#38bdf8" opacity="0.14"/>
+  <circle cx="345" cy="195" r="70" fill="#facc15" opacity="0.12"/>
+  <g transform="translate(142, 34)">
+    <path d="M58 6 C34 6 35 16 35 16 L35 28 L59 28 L59 32 L25 32 C25 32 10 30 10 56 C10 82 23 80 23 80 L31 80 L31 68 C31 68 30 55 44 55 L68 55 C68 55 81 55 81 42 L81 19 C81 19 83 6 58 6 Z" fill="#3b82f6"/>
+    <circle cx="46" cy="17" r="4" fill="#ffffff"/>
+    <path d="M58 110 C82 110 81 100 81 100 L81 88 L57 88 L57 84 L91 84 C91 84 106 86 106 60 C106 34 93 36 93 36 L85 36 L85 48 C85 48 86 61 72 61 L48 61 C48 61 35 61 35 74 L35 97 C35 97 33 110 58 110 Z" fill="#facc15"/>
+    <circle cx="70" cy="99" r="4" fill="#0f172a"/>
+  </g>
+  <text x="200" y="198" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#f8fafc">PYTHON DASTURLASH</text>
 </svg>
