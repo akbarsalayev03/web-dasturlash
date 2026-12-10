@@ -1,9 +1,3 @@
-/* ============================================================
-   UNIVERSITET KLUB — style.css (4-amaliyot)
-   To'liq va professional dizayn
-   ============================================================ */
-
-/* --- 1. Global reset --- */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; }
@@ -25,7 +19,6 @@ html { scroll-behavior: smooth; }
     --gap:         16px;
 }
 
-/* Dark mode */
 body.dark-mode {
     --bg:          #0f172a;
     --card:        #1e293b;
@@ -37,7 +30,6 @@ body.dark-mode {
     --primary-h:   #2563eb;
 }
 
-/* --- 2. Body --- */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background: var(--bg);
@@ -55,7 +47,6 @@ a:hover { text-decoration: underline; }
     padding: 0 20px;
 }
 
-/* --- 3. Header --- */
 .site-header {
     position: sticky;
     top: 0;
@@ -119,7 +110,6 @@ a:hover { text-decoration: underline; }
     cursor: pointer;
 }
 
-/* --- 4. Hero --- */
 .hero {
     display: flex;
     justify-content: center;
@@ -156,7 +146,6 @@ a:hover { text-decoration: underline; }
     gap: 16px;
 }
 
-/* --- 5. Tugmalar --- */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -192,7 +181,6 @@ a:hover { text-decoration: underline; }
 }
 .btn-ghost:hover { background: rgba(255,255,255,0.15); }
 
-/* --- 6. Statistika --- */
 .stats {
     display: flex;
     flex-wrap: wrap;
@@ -220,7 +208,6 @@ a:hover { text-decoration: underline; }
     font-weight: 600;
 }
 
-/* --- 7. Katalog kartalari --- */
 .filtrlar {
     display: flex;
     gap: 12px;
@@ -408,7 +395,6 @@ a:hover { text-decoration: underline; }
 
 .form-actions { margin-top: 8px; }
 
-/* --- 9. Modal --- */
 .modal {
     display: none;
     position: fixed;
@@ -471,7 +457,6 @@ a:hover { text-decoration: underline; }
 }
 .modal-content strong { color: var(--text); }
 
-/* --- 10. Footer --- */
 .site-footer {
     margin-top: 60px;
     background: var(--card);
@@ -526,7 +511,6 @@ a:hover { text-decoration: underline; }
     border-top: 1px solid var(--border);
 }
 
-/* --- 11. Responsive --- */
 @media (max-width: 768px) {
     .hero h1 { font-size: 1.9rem; }
     .hero p { font-size: 1rem; }
