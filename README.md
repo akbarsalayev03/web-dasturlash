@@ -11,7 +11,7 @@ Bu loyiha — web dasturlash darsi uchun amaliyot topshiriqlari.
  loyhani nginx dockerfile yordamida ishlatish qulayroq bo'lgani uchun dockerfile ham qo'shildi
  ```
  #ishga tushurish uchun
- docker build -t web-dars .
+ docker build -f Dockerfile -t web-dars .
  docker run -d -p 8080:80 --name web-dars web-dars
  ```
 
